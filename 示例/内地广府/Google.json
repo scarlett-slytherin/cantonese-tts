@@ -1,0 +1,12 @@
+{
+  "input": {
+    "text": "今日我要返工，佢反對我加班。\n今年營業額同比增長百分之三點五。\n我每星期往返香港同深圳，聽日返香港。\n影相之前，記得攞返副眼鏡。"
+  },
+  "voice": {
+    "languageCode": "yue-HK",
+    "name": "yue-HK-Standard-A"
+  },
+  "audioConfig": {
+    "audioEncoding": "MP3"
+  }
+}

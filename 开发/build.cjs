@@ -1,0 +1,12 @@
+const fs=require('node:fs'),path=require('node:path');
+process.chdir(path.join(__dirname,'..'));
+const read=f=>fs.readFileSync(f,'utf8');
+const {data}=require('../cantonese-tts/scripts/convert.cjs');
+const base='cantonese-tts/scripts/';
+const licenses=['LICENSE-jyutping.txt','LICENSE-opencc.txt','THIRD_PARTY_LICENSES.md'].map(f=>read(base+'vendor/'+f)).join('\n\n');
+const credits='原有粤语词库 cantonese-asr / assets / lexicon.tsv\n新编口语转换与选音词表 cantonese-tts\n粤拼引擎 ToJyutping 3.1.1 · https://github.com/CanCLID/to-jyutping\n简繁字形 OpenCC-JS 1.4.2 · https://github.com/nk2028/opencc-js\n\n'+licenses;
+const scripts=['vendor/jyutping','vendor/opencc','subtitle','numbers','usage','engine'].map(f=>read(base+f+'.js').replace(/\n?\/\/# sourceMappingURL=.*/g,''));
+scripts.push('const bundle='+JSON.stringify({data,sample:read('示例/地区与声调.srt'),credits})+';',read('开发/studio.js'));
+const html=read('开发/studio.html').replace('<!--bundle-->',()=>scripts.map(x=>'<script>\n'+x.replace(/<\/script/gi,'<\\/script')+'\n</script>').join('\n'));
+fs.writeFileSync('粤读-数字人配音台.html',html);
+console.log('HTML',Buffer.byteLength(html));

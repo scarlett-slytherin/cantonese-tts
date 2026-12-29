@@ -1,0 +1,6 @@
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="zh-HK">
+  <voice name="zh-HK-HiuMaanNeural"><phoneme alphabet="sapi" ph="gam 1 jat 6">今日</phoneme>我要<phoneme alphabet="sapi" ph="faan 1">返</phoneme>工，佢<phoneme alphabet="sapi" ph="faan 2">反</phoneme>對我加班。
+    今年營業額同比<phoneme alphabet="sapi" ph="zang 1 zoeng 2">增長</phoneme><phoneme alphabet="sapi" ph="baak 3">百</phoneme><phoneme alphabet="sapi" ph="fan 6">分</phoneme><phoneme alphabet="sapi" ph="zi 1">之</phoneme>三點五。
+    我每星期往<phoneme alphabet="sapi" ph="faan 2">返</phoneme><phoneme alphabet="sapi" ph="hoeng 1 gong 2">香港</phoneme>同<phoneme alphabet="sapi" ph="sam 1 zan 3">深圳</phoneme>，<phoneme alphabet="sapi" ph="ting 1 jat 6">聽日</phoneme><phoneme alphabet="sapi" ph="faan 1">返</phoneme><phoneme alphabet="sapi" ph="hoeng 1 gong 2">香港</phoneme>。
+    影<phoneme alphabet="sapi" ph="soeng 2">相</phoneme>之前，記得攞<phoneme alphabet="sapi" ph="faan 1">返</phoneme>副眼<phoneme alphabet="sapi" ph="geng 2">鏡</phoneme>。</voice>
+</speak>

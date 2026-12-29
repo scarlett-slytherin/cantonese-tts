@@ -1,0 +1,6 @@
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="zh-HK">
+  <voice name="zh-HK-HiuMaanNeural"><phoneme alphabet="sapi" ph="gam 1 jat 6">今日</phoneme>我哋去<phoneme alphabet="sapi" ph="ngan 4 hong 4">銀行</phoneme>，<phoneme alphabet="sapi" ph="hong 4 zoeng 2">行長</phoneme>帶我哋<phoneme alphabet="sapi" ph="haang 4 lou 6">行路</phoneme>去地鐵站。
+    <phoneme alphabet="sapi" ph="ting 1 jat 6">聽日</phoneme> 九點半，記得<phoneme alphabet="sapi" ph="tai 2 haa 5">睇吓</phoneme>最新嘅<phoneme alphabet="sapi" ph="lei 6 leot 2">利率</phoneme>。
+    <phoneme alphabet="sapi" ph="ni 1 gin 6 si 6">呢件事</phoneme>好<phoneme alphabet="sapi" ph="zung 6 jiu 3">重要</phoneme>，我哋要<phoneme alphabet="sapi" ph="cung 4 san 1">重新</phoneme><phoneme alphabet="sapi" ph="tai 2 haa 5">睇吓</phoneme>。
+    佢話<phoneme alphabet="sapi" ph="ting 1 jat 6">聽日</phoneme>仲有<phoneme alphabet="sapi" ph="jat 1 coeng 4">一場</phoneme> AI <phoneme alphabet="sapi" ph="fan 1 hoeng 2 wui 2">分享會</phoneme><phoneme alphabet="sapi" ph="wo 5">喎</phoneme>。</voice>
+</speak>

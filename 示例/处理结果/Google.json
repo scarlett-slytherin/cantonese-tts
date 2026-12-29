@@ -1,0 +1,12 @@
+{
+  "input": {
+    "text": "今日我哋去銀行，行長帶我哋行路去地鐵站。\n聽日 九點半，記得睇吓最新嘅利率。\n呢件事好重要，我哋要重新睇吓。\n佢話聽日仲有一場 AI 分享會喎。"
+  },
+  "voice": {
+    "languageCode": "yue-HK",
+    "name": "yue-HK-Standard-A"
+  },
+  "audioConfig": {
+    "audioEncoding": "MP3"
+  }
+}

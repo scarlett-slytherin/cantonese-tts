@@ -1,0 +1,4 @@
+interface:
+  display_name: "粤读 · 数字人粤语配音"
+  short_description: "从字幕生成粤语口播稿，按上下文选音并导出不同数字人平台可用的文件"
+  default_prompt: "用 $cantonese-tts 把这份字幕转成自然的粤语数字人口播稿，保留原字幕，核对多音字、数字和专名。"
